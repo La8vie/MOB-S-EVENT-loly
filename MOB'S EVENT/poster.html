@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>MOB'S EVENT — Affiche</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:#555;display:flex;align-items:center;justify-content:center;min-height:100vh;}
+  .poster{
+    width:1080px;height:1080px;position:relative;overflow:hidden;
+    background:#17120F;font-family:'Archivo',sans-serif;
+  }
+  /* warm glow */
+  .glow{
+    position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);
+    width:900px;height:900px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,90,31,.30) 0%,rgba(255,90,31,.12) 34%,rgba(255,90,31,0) 66%);
+  }
+  .glow2{
+    position:absolute;left:44%;top:44%;transform:translate(-50%,-50%);
+    width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,140,60,.20),rgba(255,90,31,0) 70%);
+  }
+  .lower{
+    position:absolute;left:0;right:0;bottom:172px;top:640px;
+    background:linear-gradient(180deg,rgba(10,8,7,0) 0%,rgba(10,8,7,.55) 40%,rgba(10,8,7,.75) 100%);
+  }
+
+  .eyebrow{
+    position:absolute;left:57px;top:52px;
+    font-size:22px;font-weight:700;letter-spacing:.22em;color:#E8B33C;
+  }
+  h1{
+    position:absolute;left:55px;top:86px;
+    font-size:80px;font-weight:800;line-height:1.05;
+    letter-spacing:-.028em;color:#F2ECE2;
+  }
+  h1 .o{color:#FF5A1F;}
+
+  .tagline{
+    position:absolute;left:57px;bottom:245px;
+    font-size:25px;font-weight:800;line-height:1.28;color:#F2ECE2;
+    letter-spacing:-.005em;max-width:520px;
+  }
+  .tagline .t{color:#2FA37B;}
+
+  /* price tag */
+  .tag{position:absolute;right:72px;top:292px;}
+
+  /* bus + ticket */
+  .bus-wrap{position:absolute;left:-58px;top:322px;width:590px;}
+  .ticket-wrap{position:absolute;right:14px;bottom:236px;width:392px;}
+
+  /* bottom bar */
+  .bar{
+    position:absolute;left:0;right:0;bottom:0;height:172px;
+    background:#FF5A1F;color:#17120F;
+  }
+  .bar__k{
+    position:absolute;left:57px;top:26px;
+    font-size:19px;font-weight:800;letter-spacing:.14em;
+  }
+  .bar__num{
+    position:absolute;left:55px;top:48px;
+    font-size:48px;font-weight:800;line-height:1.12;letter-spacing:.005em;
+  }
+  .bar__brand{
+    position:absolute;right:57px;top:96px;
+    font-size:29px;font-weight:800;letter-spacing:-.01em;
+  }
+</style>
+</head>
+<body>
+<div class="poster">
+  <div class="glow"></div>
+  <div class="glow2"></div>
+  <div class="lower"></div>
+
+  <p class="eyebrow">LE CONCEPT MOB'S EVENT</p>
+  <h1>TON TICKET.<br>TON <span class="o">TRANSPORT.</span></h1>
+
+  <!-- ══ PRICE TAG ══ -->
+  <div class="tag">
+    <svg width="185" height="200" viewBox="0 0 185 200">
+      <path d="M92 6 L96 74" stroke="#F2ECE2" stroke-width="3" fill="none" opacity=".9"/>
+      <g transform="rotate(-7 92 130)">
+        <rect x="22" y="66" width="140" height="122" rx="12" fill="#0d0a08" opacity=".45" transform="translate(5 7)"/>
+        <rect x="22" y="66" width="140" height="122" rx="12" fill="#E8B33C"/>
+        <rect x="22" y="66" width="140" height="122" rx="12" fill="url(#tagShine)"/>
+        <circle cx="92" cy="84" r="7" fill="#17120F"/>
+        <text x="92" y="130" font-family="Archivo" font-size="35" font-weight="800" fill="#17120F" text-anchor="middle">PRIX</text>
+        <text x="92" y="160" font-family="Archivo" font-size="35" font-weight="800" fill="#17120F" text-anchor="middle">MINI</text>
+        <text x="92" y="180" font-family="Archivo" font-size="17" font-weight="700" fill="#17120F" text-anchor="middle" letter-spacing="1">GARANTI</text>
+      </g>
+      <defs>
+        <linearGradient id="tagShine" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
+          <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <!-- ══ BUS ══ -->
+  <div class="bus-wrap">
+    <svg viewBox="0 0 340 170" width="590">
+      <defs>
+        <linearGradient id="pBody" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#FFDF8E"/>
+          <stop offset=".38" stop-color="#EFBB45"/>
+          <stop offset="1" stop-color="#A9741A"/>
+        </linearGradient>
+        <linearGradient id="pGlass" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#443F3A"/>
+          <stop offset="1" stop-color="#12100E"/>
+        </linearGradient>
+        <linearGradient id="pShine" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity=".5"/>
+          <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="pBeam" cx="0" cy=".5" r="1">
+          <stop offset="0" stop-color="#FFF3C4" stop-opacity=".85"/>
+          <stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+
+      <g transform="rotate(-9 170 90)">
+        <!-- speed lines -->
+        <g stroke="#FF5A1F" stroke-linecap="round" fill="none">
+          <path d="M2 52h40" stroke-width="7" opacity=".85"/>
+          <path d="M14 76h34" stroke-width="7" opacity=".55"/>
+          <path d="M0 100h44" stroke-width="7" opacity=".7"/>
+        </g>
+
+        <!-- shadow -->
+        <ellipse cx="190" cy="152" rx="120" ry="10" fill="#000" opacity=".45"/>
+
+        <!-- body -->
+        <path d="M68 28h172c16 0 30 6 42 18l28 28c6 6 10 14 10 22v20c0 8-6 14-14 14H68c-10 0-18-8-18-18V46c0-10 8-18 18-18z" fill="url(#pBody)"/>
+        <path d="M68 28h172c16 0 30 6 42 18H52c2-10 8-18 16-18z" fill="#FFEDB8" opacity=".45"/>
+
+        <!-- windshield -->
+        <path d="M252 42c12 2 20 6 28 14l20 20c4 4 2 10-4 10h-44z" fill="url(#pGlass)"/>
+        <path d="M252 42c12 2 20 6 28 14l8 8-36-4z" fill="url(#pShine)"/>
+
+        <!-- window strip -->
+        <rect x="68" y="42" width="168" height="44" rx="10" fill="url(#pGlass)"/>
+        <rect x="68" y="42" width="168" height="6" rx="3" fill="#FF5A1F" opacity=".5"/>
+        <g stroke="#EFBB45" stroke-width="5" opacity=".92">
+          <path d="M110 42v44M152 42v44M194 42v44"/>
+        </g>
+        <g fill="#fff" opacity=".15">
+          <path d="M80 86 116 42h18L98 86z"/>
+          <path d="M164 86 200 42h10l-36 44z"/>
+        </g>
+
+        <!-- livery stripe -->
+        <path d="M50 100h282v14H50z" fill="#FF5A1F"/>
+        <path d="M50 114h282v6H50z" fill="#12100E" opacity=".3"/>
+
+        <!-- door line -->
+        <rect x="240" y="92" width="6" height="38" rx="3" fill="#12100E" opacity=".45"/>
+
+        <!-- headlight + beam -->
+        <path d="M336 88v20c-12 0-18-4-18-10s6-10 18-10z" fill="#FFF3C4"/>
+        <rect x="312" y="78" width="80" height="40" fill="url(#pBeam)"/>
+        <rect x="50" y="88" width="8" height="12" rx="4" fill="#FF5A1F"/>
+
+        <!-- wheel arches -->
+        <g fill="none" stroke="#8A6214" stroke-width="4" opacity=".65">
+          <path d="M84 124a28 28 0 0 1 56 0"/>
+          <path d="M236 124a28 28 0 0 1 56 0"/>
+        </g>
+
+        <!-- wheels -->
+        <g>
+          <circle cx="112" cy="128" r="24" fill="#12100E"/>
+          <circle cx="112" cy="128" r="13" fill="#2A2724"/>
+          <circle cx="112" cy="128" r="6" fill="#EFBB45"/>
+          <g stroke="#EFBB45" stroke-width="3" opacity=".85">
+            <path d="M112 116v6M112 134v6M100 128h6M118 128h6"/>
+          </g>
+        </g>
+        <g>
+          <circle cx="264" cy="128" r="24" fill="#12100E"/>
+          <circle cx="264" cy="128" r="13" fill="#2A2724"/>
+          <circle cx="264" cy="128" r="6" fill="#EFBB45"/>
+          <g stroke="#EFBB45" stroke-width="3" opacity=".85">
+            <path d="M264 116v6M264 134v6M252 128h6M270 128h6"/>
+          </g>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <!-- ══ TICKET ══ -->
+  <div class="ticket-wrap">
+    <svg viewBox="0 0 400 260" width="392">
+      <defs>
+        <linearGradient id="tkt" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#FF6B33"/>
+          <stop offset="1" stop-color="#E8460F"/>
+        </linearGradient>
+      </defs>
+      <g transform="rotate(4 200 130)">
+        <rect x="24" y="30" width="352" height="200" rx="16" fill="#000" opacity=".4" transform="translate(6 10)"/>
+        <path d="M36 30h150v6a12 12 0 0 0 0 24v10a12 12 0 0 0 0 24v10a12 12 0 0 0 0 24v10a12 12 0 0 0 0 24v8H36a12 12 0 0 1-12-12V42a12 12 0 0 1 12-12z" fill="url(#tkt)"/>
+        <path d="M214 30h150a12 12 0 0 1 12 12v146a12 12 0 0 1-12 12H214v-8a12 12 0 0 1 0-24v-10a12 12 0 0 1 0-24v-10a12 12 0 0 1 0-24V60a12 12 0 0 1 0-24z" fill="url(#tkt)"/>
+        <rect x="58" y="72" width="112" height="22" rx="8" fill="#F5EDE4"/>
+        <rect x="58" y="106" width="82" height="14" rx="7" fill="#A33208"/>
+        <rect x="270" y="72" width="26" height="88" rx="9" fill="#F5EDE4"/>
+        <circle cx="200" cy="212" r="13" fill="#17120F"/>
+      </g>
+    </svg>
+  </div>
+
+  <p class="tagline">ON MOBILISE, ON TRANSPORTE,<br><span class="t">TU PROFITES.</span></p>
+
+  <div class="bar">
+    <p class="bar__k">RÉSERVE MAINTENANT</p>
+    <p class="bar__num">01 00 02 83 49<br>01 41 17 89 26</p>
+    <p class="bar__brand">MOB'S EVENT</p>
+  </div>
+</div>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f"}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a216c69b3f58b7a5',t:'MTc4NTEwNDI2MA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
